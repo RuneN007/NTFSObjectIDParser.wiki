@@ -5,6 +5,7 @@ This App requires that you have exported the NTFS $MFT and the $ObjID system fil
 ## Export the necessary system files:
 
 `icat -o 32 ForensicContainer.E01 0 > MFT.bin`
+
 The $ObjID file can be found in the $Extent directory. Use fls to find the inode number, we assume it is 25 in the example below (you should check the inode number of the $ObjID file in your case):
 
 `icat -o 32 ForensicContainer.E01 25-160 > ObjectID-Index-Allocation-Attribute.bin`
