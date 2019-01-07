@@ -10,6 +10,7 @@ Start by exporting the MFT table $MFT, it has always inode number 0.
 The $ObjID file can be found in the $Extent directory (normally inode 11). Use fls to find the inode number, we assume it is 25 in the example below (you should check the inode number of the $ObjID file in your case):
 
 `fls -o 32 ForensicContainer.E01 11`
+
 `icat -o 32 ForensicContainer.E01 25-160 > ObjectID-Index-Allocation-Attribute.bin`
 
 If you get an error on the command above, then you either used the wrong inode, or the there are only a very few files on the NTFS partition. If the latter is the case, then you can try to export the Root Index Attribute instead:
