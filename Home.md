@@ -3,6 +3,7 @@
 This App requires that you have exported the NTFS $MFT and the $ObjID system file. Let us assume the NTFS volume starts at sector 32 (use mmls to find the sector to the NTFS partition in your case)
 
 ## Export the necessary system files:
+Start by exporting the MFT table $MFT, it has always inode number 0.
 
 `icat -o 32 ForensicContainer.E01 0 > MFT.bin`
 
