@@ -4,7 +4,7 @@ This App requires that you have a developer system, and that you have the QT lib
 
 If you use MacOS, install qt using
 
-`brew install qt
+`brew install qt`
 
 After unpacking the source below, change the NTFSObjIDParser.pro by commenting out the line #QMAKE_MAC_SDK = macosx13.1
 
